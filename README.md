@@ -6,8 +6,8 @@ A fast, simple PDF viewer and toolkit for Windows.
 
 Get the latest installer from the [Releases page](https://github.com/asankawaga/Hyperpdf---release/releases).
 
-File: `HyperPDF.Setup.1.3.0.exe`
-Verify it with `SHA256SUMS.txt` (SHA-256 `05133d7ff88faf72c693dbed150b01457c8784d1d3c21362805f13a5e327192c`).
+File: `HyperPDF.Setup.1.3.1.exe`
+Verify it with `SHA256SUMS.txt` (SHA-256 `9fd6eb9dc3f7e54f14844816c9de0526a0be733533f7d33463a12a643307075e`).
 
 ## System requirements
 
@@ -16,7 +16,7 @@ Verify it with `SHA256SUMS.txt` (SHA-256 `05133d7ff88faf72c693dbed150b01457c8784
 
 ## Install
 
-1. Download `HyperPDF.Setup.1.3.0.exe`.
+1. Download `HyperPDF.Setup.1.3.1.exe`.
 2. Double-click the file and follow the installer steps.
 3. Launch HyperPDF from the Start menu or desktop shortcut.
 

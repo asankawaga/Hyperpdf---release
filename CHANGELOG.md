@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.3.1
+
+Recommended for everyone on 1.3.0.
+
+### Important
+- The free license request in 1.3.0 used an email address that does not work. Requests now go to info@hyperdim-innovation.com. If you sent one from 1.3.0, please send it again.
+- When the text converter starts, it deletes copies of documents left behind by earlier conversions. Files you saved yourself are not touched.
+
+### New
+- Undo and redo for edits.
+- Application menu with recent files.
+- Search marks every match and moves to each one in turn.
+- Paste a signature image; its background is removed. Drag, resize and rotate the signature on the page.
+- Watermarks can be previewed, replaced and removed.
+
+### Fixes
+- Password-protected and restricted PDFs can no longer be damaged by editing. You can view, print and export them as images.
+- Moving, deleting or merging pages keeps bookmarks, attachments, form fields and the document title.
+- The app asks before closing a document with unsaved changes.
+- Saving shows where the file went, or why it could not be saved.
+- Each page now prints on one sheet.
+- Signatures land in the right place on rotated and cropped pages.
+- The text converter deletes its copy of your document when it finishes.
+
+### Known limit
+- After you delete a page, a picture or font it shared with a remaining page can stay inside the file.
+
 ## 1.3.0
 
 ### New
